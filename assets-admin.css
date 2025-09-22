@@ -1,0 +1,9 @@
+.prc-filter-bar{margin:12px 0;display:flex;gap:8px;align-items:center}
+.prc-search-input{min-width:320px;padding:6px 10px;border:1px solid #8c8f94;border-radius:4px}
+.prc-inline-form{display:inline-flex;gap:6px;align-items:center}
+.prc-col-pct{min-width:210px}
+.prc-email-settings .prc-email-grid{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:12px}
+.prc-email-settings .prc-shortcodes ul{margin:0;padding-left:18px}
+.prc-email-settings .prc-shortcodes li{margin-bottom:8px}
+.poojari-dashboard .nav-tab-wrapper{margin-top:12px}
+.poojari-dashboard table{width:100%;margin-top:12px}
